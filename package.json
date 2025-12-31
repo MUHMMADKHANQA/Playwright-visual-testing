@@ -1,0 +1,33 @@
+{
+  "name": "playwright-visual-testing",
+  "version": "1.0.0",
+  "description": "Visual regression testing setup with Playwright, Percy, and BackstopJS",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:percy": "cross-env VISUAL_TEST_TOOL=percy percy exec -- playwright test",
+    "test:backstop": "cross-env VISUAL_TEST_TOOL=backstop playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "backstop:test": "backstop test",
+    "backstop:approve": "backstop approve",
+    "backstop:reference": "backstop reference"
+  },
+  "keywords": [
+    "playwright",
+    "visual-testing",
+    "percy",
+    "backstopjs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@percy/cli": "^1.27.0",
+    "@percy/playwright": "^1.0.0",
+    "backstopjs": "^6.2.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.3.1"
+  }
+}
+
